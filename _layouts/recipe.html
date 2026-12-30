@@ -1,0 +1,23 @@
+---
+layout: default
+---
+<article class="recipe" data-servings="{{ page.servings }}">
+  {% if page.image %}<img class="hero" src="{{ '/images/' | append: page.image | relative_url }}" alt="">{% endif %}
+  <h1>{{ page.title | escape }}</h1>
+  <p class="meta">
+    {% if page.time %}<span>{{ page.time | escape }}</span>{% endif %}
+    {% if page.prep %}<span>Prep {{ page.prep | escape }}</span>{% endif %}
+    {% if page.cook %}<span>Cook {{ page.cook | escape }}</span>{% endif %}
+    {% for tag in page.tags %}<a class="tag" href="{{ '/' | relative_url }}?tag={{ tag | url_encode }}">{{ tag | escape }}</a>{% endfor %}
+  </p>
+  <div class="tools">
+    <div id="scale" hidden>
+      <label for="scale-input" id="scale-label"></label>
+      <input type="range" id="scale-input">
+    </div>
+    <button type="button" id="wake" aria-pressed="false" hidden>Keep screen on</button>
+  </div>
+  <div class="content">
+{{ content }}
+  </div>
+</article>

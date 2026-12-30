@@ -1,0 +1,12 @@
+title: Recipes
+description: Recipes I cook and get asked about.
+
+defaults:
+  - scope:
+      path: "recipes"
+    values:
+      layout: recipe
+
+exclude:
+  - README.md
+  - test.js

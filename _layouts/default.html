@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
+  <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+  <meta property="og:site_name" content="{{ site.title | escape }}">
+  {% if page.image %}<meta property="og:image" content="{{ '/images/' | append: page.image | absolute_url }}">{% endif %}
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  <script defer src="{{ '/assets/site.js' | relative_url }}"></script>
+</head>
+<body>
+  <header class="site-header"><a href="{{ '/' | relative_url }}">{{ site.title | escape }}</a></header>
+  <main>
+{{ content }}
+  </main>
+</body>
+</html>
