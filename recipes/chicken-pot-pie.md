@@ -52,3 +52,12 @@ Source: [RecipeTin Eats](https://www.recipetineats.com/chicken-pot-pie/), with a
 9. Heat oven to 180°C. Roll out the crust a little wider than the dish.
 10. Brush the rim with egg, top with the crust and press the edges down. Brush with egg and cut a slit in the middle.
 11. Bake 35-40 min, until deep golden.
+
+## Tips
+
+- Poach gently and do not let the milk boil, or it can split.
+- Get the sauce to the thickness you want before filling the dish. It will not thicken any further in the oven.
+- Cool the filling before the crust goes on. Hot filling melts the butter in the pastry.
+- For a richer filling, swap up to 180 ml of the milk for cream, stirred in after the flour rather than used for poaching.
+- No parmesan? Use about 150 g of cheddar or another melting cheese.
+- Assembled but unbaked, it keeps 2 days in the fridge or 3 months in the freezer (thaw overnight before baking). Baked, it keeps 4 days; reheat covered with foil for 20 min at 180°C.
