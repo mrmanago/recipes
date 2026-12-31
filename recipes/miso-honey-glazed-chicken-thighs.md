@@ -1,16 +1,17 @@
 ---
 title: "Miso Honey Glazed Chicken Thighs"
 category: Main dishes
-tags: [chicken, stove top]
+tags: [chicken]
 servings: 2
-time: "About 20 min"
+time: 20
 ---
 
 ## Ingredients
 
-- {4} boneless, skinless chicken thighs (about 500 g)
-- Salt and pepper
-- {1} tbsp potato starch or cornstarch
+- {500} g chicken thighs (about 4), boneless and skinless
+- Salt
+- Black pepper
+- {1} tbsp cornstarch (or potato starch)
 - {2} tbsp neutral oil
 
 ### Miso honey glaze
@@ -21,7 +22,8 @@ time: "About 20 min"
 - {1} tsp vinegar
 - {1} tsp sesame oil
 - {1} tbsp honey
-- Grated ginger and garlic, to taste
+- Ginger, grated, to taste
+- Garlic, grated, to taste
 
 ### To serve
 

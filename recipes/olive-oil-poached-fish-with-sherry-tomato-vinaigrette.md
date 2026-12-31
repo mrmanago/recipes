@@ -1,9 +1,9 @@
 ---
 title: "Olive Oil-Poached Fish with Sherry-Tomato Vinaigrette"
 category: Main dishes
-tags: [fish, stove top, oven]
+tags: [fish, oven]
 servings: 4
-time: "About 40 min"
+time: 40
 ---
 
 Source: [America’s Test Kitchen recipe](https://www.americastestkitchen.com/recipes/6979-poached-fish-fillets-with-sherry-tomato-vinaigrette) · [technique article](https://www.americastestkitchen.com/articles/7747-how-to-poach-fish-in-olive-oil-for-ultra-silky-texture)
@@ -23,7 +23,7 @@ Source: [America’s Test Kitchen recipe](https://www.americastestkitchen.com/re
 - {1/2} small shallot, peeled
 - {4} tsp sherry vinegar
 - Kosher salt
-- {1/2} tsp pepper
+- {1/2} tsp black pepper
 - {1} tbsp chopped parsley
 - {55} g cherry tomatoes, sliced into thin rounds
 

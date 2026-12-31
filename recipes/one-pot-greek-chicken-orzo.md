@@ -1,9 +1,9 @@
 ---
 title: "One-Pot Greek Chicken Orzo"
 category: Main dishes
-tags: [chicken, stove top, oven]
+tags: [chicken, oven]
 servings: 4
-time: "50 min"
+time: 50
 ---
 
 Source: [RecipeTin Eats](https://www.recipetineats.com/one-pot-baked-greek-chicken-orzo-risoni/)
@@ -12,13 +12,14 @@ Source: [RecipeTin Eats](https://www.recipetineats.com/one-pot-baked-greek-chick
 
 ### Chicken
 
-- {500} g boneless chicken thighs, in 2 cm pieces
+- {500} g chicken thighs, boneless, in 2 cm pieces
 - {2} garlic cloves, minced
 - {1} tbsp dried oregano
 - {1} tbsp olive oil
 - {1/2} tbsp lemon juice
 - {1} tsp lemon zest
-- {1/2} tsp each salt and pepper
+- {1/2} tsp salt
+- {1/2} tsp black pepper
 
 ### Orzo
 
@@ -29,11 +30,12 @@ Source: [RecipeTin Eats](https://www.recipetineats.com/one-pot-baked-greek-chick
 - {1} red bell pepper, cubed
 - {1} tbsp dried oregano
 - {600} ml low-sodium chicken stock
-- {400} g can crushed tomatoes
+- {400} g crushed tomatoes, canned
 - {1} tbsp tomato paste
 - {270} g orzo
 - {250} g cherry tomatoes
-- {1} tsp salt and {1/2} tsp pepper
+- {1} tsp salt
+- {1/2} tsp black pepper
 
 ### To finish
 

@@ -1,9 +1,9 @@
 ---
 title: "One-Pot Mexican Chicken and Rice"
 category: Main dishes
-tags: [chicken, stove top, oven]
+tags: [chicken, oven]
 servings: 5
-time: "About 1 hr"
+time: 60
 ---
 
 Source: [RecipeTin Eats](https://www.recipetineats.com/one-pot-mexican-chicken-rice/)
@@ -12,14 +12,16 @@ Source: [RecipeTin Eats](https://www.recipetineats.com/one-pot-mexican-chicken-r
 
 ### Spice mix
 
-- {2} tsp each garlic powder, paprika and cumin
+- {2} tsp garlic powder
+- {2} tsp paprika
+- {2} tsp cumin
 - {1 3/4} tsp salt
 - {1/2} tsp cayenne (optional)
 - Black pepper
 
 ### Chicken and rice
 
-- {5} bone-in, skin-on chicken thighs
+- {5} chicken thighs, bone-in and skin-on
 - {2} tbsp olive oil
 - {1} tbsp lime juice
 - {1} small onion, diced
@@ -29,8 +31,10 @@ Source: [RecipeTin Eats](https://www.recipetineats.com/one-pot-mexican-chicken-r
 - {240} ml low-sodium chicken stock
 - {190} ml passata
 - {150} g corn
-- {400} g can black beans, drained and rinsed
-- Lime, cilantro, jalapeño to serve
+- {400} g black beans, canned, drained and rinsed
+- Lime, to serve
+- Cilantro, to serve
+- Jalapeño, to serve
 
 ## Steps
 

@@ -1,8 +1,7 @@
 ---
 title: "Ravioli with Sage Butter"
 category: Main dishes
-tags: [stove top]
-time: "About 20 min"
+time: 20
 ---
 
 ## Ingredients
@@ -12,7 +11,8 @@ time: "About 20 min"
 - {60} g butter
 - {2} tsp olive oil
 - About {20} fresh sage leaves
-- Salt and black pepper
+- Salt
+- Black pepper
 - {30} g grated parmesan, to serve
 
 ## Steps

@@ -1,9 +1,9 @@
 ---
 title: "Beef Rice Noodles"
 category: Main dishes
-tags: [beef, stove top]
+tags: [beef]
 servings: 2
-time: "About 40 min"
+time: 40
 ---
 
 Source: [RecipeTin Eats](https://www.recipetineats.com/beef-rice-noodles/)
@@ -23,7 +23,7 @@ Source: [RecipeTin Eats](https://www.recipetineats.com/beef-rice-noodles/)
 - {3} tbsp oyster sauce
 - {2} tsp sugar
 - {1} tbsp water
-- Pinch of white pepper
+- White pepper, a pinch
 
 ### Stir fry
 

@@ -1,15 +1,16 @@
 ---
 title: "Light Lemon Salmon Orzo"
 category: Main dishes
-tags: [fish, stove top]
+tags: [fish]
 servings: 2
-time: "About 30 min"
+time: 30
 ---
 
 ## Ingredients
 
 - {2} salmon fillets (about 150 g each)
-- Salt and pepper
+- Salt
+- Black pepper
 - {1} tbsp olive oil
 - {15} g butter, plus a little to finish
 - {1} onion, finely chopped
@@ -20,7 +21,7 @@ time: "About 30 min"
 - {200} g cherry tomatoes
 - {100} g spinach
 - {1} lemon, zest and juice
-- Dill or parsley
+- Dill (or parsley)
 
 ## Steps
 

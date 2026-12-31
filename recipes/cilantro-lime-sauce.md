@@ -1,8 +1,7 @@
 ---
 title: "Cilantro Lime Sauce"
 category: Sides & sauces
-tags: [sauce]
-time: "15 min"
+time: 15
 ---
 
 Source: Jose.elCook. Keeps 3-4 days, airtight in the fridge.
@@ -10,10 +9,10 @@ Source: Jose.elCook. Keeps 3-4 days, airtight in the fridge.
 ## Ingredients
 
 - {1} ripe avocado
-- Small bunch cilantro
+- {1} small bunch cilantro
 - {2} jalapeños
 - {4} tbsp lime juice
-- {4} tbsp mayo
+- {4} tbsp mayonnaise
 - {4} tbsp sour cream
 - {3} garlic cloves, raw or fried golden
 - {1} packet chicken bouillon

@@ -1,16 +1,16 @@
 ---
 title: "Oyakodon"
 category: Main dishes
-tags: [chicken, stove top]
+tags: [chicken]
 servings: 2
-time: "25 min"
+time: 25
 ---
 
 Source: [Just One Cookbook](https://www.justonecookbook.com/oyakodon/)
 
 ## Ingredients
 
-- {285} g boneless, skinless chicken thighs
+- {285} g chicken thighs, boneless and skinless
 - {115} g yellow onion, sliced
 - {1} tbsp sake
 - {3}-{4} eggs, room temperature
@@ -19,7 +19,7 @@ Source: [Just One Cookbook](https://www.justonecookbook.com/oyakodon/)
 - {2} tbsp mirin
 - {2} tsp sugar
 - {500} g cooked Japanese rice
-- Mitsuba or green onion
+- Green onion (or mitsuba)
 
 ## Steps
 

@@ -1,9 +1,9 @@
 ---
 title: "Steamed Fish with Ginger & Scallion"
 category: Main dishes
-tags: [fish, stove top]
+tags: [fish]
 servings: 4
-time: "25 min"
+time: 25
 ---
 
 Source: [Made With Lau](https://www.madewithlau.com/recipes/steamed-fish-ginger-scallion)
@@ -14,7 +14,7 @@ Source: [Made With Lau](https://www.madewithlau.com/recipes/steamed-fish-ginger-
 - {28} g ginger
 - {5} green onions
 - {5} sprigs cilantro (optional)
-- {2} tbsp oil
+- {2} tbsp neutral oil
 - {2} tbsp light soy sauce
 - {1/2} tsp dark soy sauce
 - {1/2} tbsp cooking wine

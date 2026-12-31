@@ -1,9 +1,9 @@
 ---
 title: "Creamy Chicken Pasta"
 category: Main dishes
-tags: [chicken, stove top]
+tags: [chicken]
 servings: 4
-time: "20 min"
+time: 20
 ---
 
 Source: [RecipeTin Eats](https://www.recipetineats.com/chicken-pasta-recipe/)
@@ -13,7 +13,8 @@ Source: [RecipeTin Eats](https://www.recipetineats.com/chicken-pasta-recipe/)
 - {300} g fettuccine
 - {30} g butter
 - {2} chicken breasts, halved horizontally
-- {1/2} tsp each salt and pepper
+- {1/2} tsp salt
+- {1/2} tsp black pepper
 - {2} garlic cloves, minced
 - {120} ml dry white wine (or stock)
 - {120} ml low-sodium chicken stock

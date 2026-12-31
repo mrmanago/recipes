@@ -1,9 +1,9 @@
 ---
 title: "Beef, Cheese & Black Bean Enchiladas"
 category: Main dishes
-tags: [beef, stove top, oven]
+tags: [beef, oven]
 servings: 4
-time: "45 min"
+time: 45
 ---
 
 Sauce from [the chicken version](https://www.recipetineats.com/chicken-enchiladas/), filling adapted from [beef enchiladas](https://www.recipetineats.com/beef-enchiladas/)
@@ -12,7 +12,9 @@ Sauce from [the chicken version](https://www.recipetineats.com/chicken-enchilada
 
 ### Spice mix
 
-- {1} tsp each onion powder, garlic powder and salt
+- {1} tsp onion powder
+- {1} tsp garlic powder
+- {1} tsp salt
 - {1} tbsp cumin
 - {1} tbsp paprika
 - {1} tbsp dried oregano
@@ -25,7 +27,7 @@ Sauce from [the chicken version](https://www.recipetineats.com/chicken-enchilada
 - {3} tbsp flour
 - {500} ml low-sodium chicken stock
 - {375} ml passata
-- About {2} tbsp of the spice mix
+- Spice mix (from above), about {2} tbsp
 
 ### Filling and topping
 
@@ -33,9 +35,9 @@ Sauce from [the chicken version](https://www.recipetineats.com/chicken-enchilada
 - {1} onion, chopped
 - {2} garlic cloves, minced
 - {500} g ground beef
-- {400} g can black beans, drained
-- {100} g grated cheese for the filling
-- {150} g grated cheese for the top
+- {400} g black beans, canned, drained
+- {100} g grated cheese, for the filling
+- {150} g grated cheese, for the top
 - {8} tortillas
 
 ## Steps

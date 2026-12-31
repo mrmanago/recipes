@@ -2,14 +2,15 @@
 title: "Fish Burritos"
 category: Main dishes
 tags: [fish]
-time: "About 20 min"
+time: 50
 ---
 
 ## Ingredients
 
 - Tortillas
 - Lekkerbekjes
-- Pico de gallo and green sauce (Cilantro Lime Sauce), both below
+- [Pico de gallo](pico-de-gallo.html)
+- [Cilantro lime sauce](cilantro-lime-sauce.html)
 - Cheese
 
 ## Steps

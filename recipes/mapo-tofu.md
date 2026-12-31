@@ -1,11 +1,9 @@
 ---
 title: "Mapo Tofu"
 category: Main dishes
-tags: [pork, stove top]
+tags: [pork]
 servings: 4
-time: "45 min"
-prep: 20 min
-cook: 25 min
+time: 45
 ---
 
 Source: [RecipeTin Eats](https://www.recipetineats.com/mapo-tofu/)
@@ -43,9 +41,9 @@ Source: [RecipeTin Eats](https://www.recipetineats.com/mapo-tofu/)
 - {1} green onion, finely sliced
 - {1} tsp toasted sesame oil
 
-### Cornflour slurry
+### Cornstarch slurry
 
-- {2} tsp cornflour
+- {2} tsp cornstarch
 - {60} ml water
 
 ## Steps
@@ -58,7 +56,7 @@ Source: [RecipeTin Eats](https://www.recipetineats.com/mapo-tofu/)
 6. Add the stock and {1} tsp light soy and turn the heat to medium-high. Once bubbling, gently add the tofu, leaving behind any water in its bowl.
 7. Simmer gently 10 min, pushing a spatula across the base now and then so it does not catch. Avoid stirring, or the tofu breaks. It should still be saucy.
 8. Add the sugar, pork and half the Sichuan pepper powder and stir gently.
-9. Mix the cornflour and water, pour it all over the surface and stir gently again.
+9. Mix the cornstarch and water, pour it all over the surface and stir gently again.
 10. Stir in the sesame oil and most of the green onion. Serve over rice, sprinkled with the remaining Sichuan pepper and green onion.
 
 ## Tips

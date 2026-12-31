@@ -1,11 +1,9 @@
 ---
 title: "Creamy Baked Fish on Potato Gratin"
 category: Main dishes
-tags: [fish, stove top, oven]
+tags: [fish, oven]
 servings: 4
-time: "About 1 hr"
-prep: 10 min
-cook: 45 min
+time: 60
 ---
 
 Source: [RecipeTin Eats](https://www.recipetineats.com/creamy-baked-fish-on-potato-gratin/)

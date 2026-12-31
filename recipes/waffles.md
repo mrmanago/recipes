@@ -1,9 +1,9 @@
 ---
 title: "Waffles"
-category: Main dishes
-tags: [breakfast, tosti machine]
+category: Breakfast
+tags: [tosti machine]
 servings: 12 waffles
-time: "20 min"
+time: 20
 ---
 
 Source: [Preppy Kitchen](https://preppykitchen.com/waffle-recipe/)
@@ -25,3 +25,8 @@ Source: [Preppy Kitchen](https://preppykitchen.com/waffle-recipe/)
 2. Whisk dry ingredients; whisk wet ones separately.
 3. Combine just until mixed.
 4. Grease iron and cook until golden. Keep on a rack.
+
+## Tips
+
+- Set the waffle iron to about 200°C and let it heat fully before the first waffle.
+- Let the iron heat back up between waffles.

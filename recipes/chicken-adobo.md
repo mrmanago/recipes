@@ -1,21 +1,21 @@
 ---
 title: "Chicken Adobo"
 category: Main dishes
-tags: [chicken, stove top]
+tags: [chicken]
 servings: 6
-time: "About 1 hr"
+time: 60
 ---
 
 ## Ingredients
 
-- {4} skin-on chicken drumsticks
-- {4} skin-on, bone-in chicken thighs
+- {4} chicken drumsticks, skin-on
+- {4} chicken thighs, skin-on and bone-in
 - Neutral oil
 - {3} large onions, sliced
-- Lots of chopped garlic (about 20 cloves)
+- {20} garlic cloves, chopped
 - {20} g sliced ginger
 - {1} star anise
-- Freshly ground black pepper
+- Black pepper, freshly ground
 - {1} tbsp black peppercorns
 - {50} g palm sugar, shaved or grated
 - {300} ml unseasoned rice vinegar
@@ -25,7 +25,7 @@ time: "About 1 hr"
 - {6} bay leaves
 - Green beans
 - White rice
-- Sliced green onions, to garnish
+- Green onions, sliced, to garnish
 - Sesame seeds
 
 ## Steps

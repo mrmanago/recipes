@@ -1,9 +1,9 @@
 ---
 title: "Chicken Enchilada Rice Casserole"
 category: Main dishes
-tags: [chicken, stove top, oven]
+tags: [chicken, oven]
 servings: 5
-time: "40 min"
+time: 40
 ---
 
 Source: [RecipeTin Eats](https://www.recipetineats.com/one-pot-chicken-enchilada-rice-casserole/)
@@ -24,7 +24,8 @@ Source: [RecipeTin Eats](https://www.recipetineats.com/one-pot-chicken-enchilada
 - {1 1/2} tsp ground coriander
 - {2} tsp onion powder
 - {1} tbsp brown sugar
-- Salt and pepper
+- Salt
+- Black pepper
 - {270} g white rice
 - {125}-{150} g grated cheese
 - Cilantro (optional)

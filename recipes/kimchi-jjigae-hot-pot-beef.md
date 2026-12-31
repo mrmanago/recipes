@@ -1,8 +1,8 @@
 ---
 title: "Kimchi Jjigae Hot Pot (Beef)"
 category: Main dishes
-tags: [beef, stove top]
-time: "About 1 hr"
+tags: [beef]
+time: 60
 ---
 
 Adapted from [Maangchi](https://www.maangchi.com/recipe/kimchi-jjigae)
@@ -12,7 +12,7 @@ Adapted from [Maangchi](https://www.maangchi.com/recipe/kimchi-jjigae)
 ### Anchovy stock (double it for extra top-ups)
 
 - {7} large dried anchovies, cleaned
-- A few slices Korean radish or daikon
+- Korean radish (or daikon), a few slices
 - {1} piece dried kelp (10 × 13 cm)
 - {3} green onion roots
 - {950} ml water

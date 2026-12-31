@@ -2,28 +2,54 @@
 layout: default
 ---
 {% assign recipes = site.pages | where: "layout", "recipe" | sort_natural: "title" %}
-{% assign groups = recipes | group_by_exp: "r", "r.category | default: 'Other'" | sort_natural: "name" %}
-<input type="search" id="search" placeholder="Search recipes or ingredients" aria-label="Search recipes or ingredients">
-<div id="tags" class="tags" aria-label="Filter by tag"></div>
+{% assign groups = recipes | group_by_exp: "r", "r.category | default: 'Other'" %}
+{% assign names = groups | map: "name" | sort_natural %}
+{% assign names = site.sections | concat: names | uniq %}
+<div class="controls">
+  <input type="search" id="search" placeholder="Search recipes or ingredients" aria-label="Search recipes or ingredients" autocomplete="off">
+  <select id="sort" aria-label="Order by" autocomplete="off">
+    <option value="name">Order by name</option>
+    <option value="time">Order by time</option>
+  </select>
+  <button type="button" id="pick" aria-pressed="false">Shopping list</button>
+</div>
+<div id="tags" data-groups="{{ site.tag_groups | jsonify | escape }}"></div>
+<p id="status"><span id="count"></span> <button type="button" id="clear" hidden>Clear filters</button></p>
 <div class="categories">
-  {% for group in groups %}
-  <section class="category"{% if group.name == "Other" %} style="order: 1"{% endif %}>
+  {% for name in names %}
+  {% assign group = groups | where: "name", name | first %}
+  {% if group %}
+  <section class="category">
     <h2>{{ group.name | escape }}</h2>
     <div class="cards">
       {% for r in group.items %}
-      {% comment %} ponytail: without a `time`, total time reads the leading number of prep/cook as minutes ("90 min", not "1 h 30 min"). {% endcomment %}
-      {% assign mins = r.prep | plus: 0 | plus: r.cook %}
-      {% assign rest = mins | modulo: 60 %}
-      <a class="card" href="{{ r.url | relative_url }}"
+      <a class="card" href="{{ r.url | relative_url }}" data-minutes="{{ r.time }}"
          data-tags="{{ r.tags | join: ',' | escape }}"
          data-search="{{ r.title | append: ' ' | append: r.content | strip_html | normalize_whitespace | downcase | escape }} {{ r.tags | join: ' ' | downcase | escape }}">
         {% if r.image %}<img src="{{ '/images/' | append: r.image | relative_url }}" alt="" loading="lazy">{% endif %}
         <span class="card-title">{{ r.title | escape }}</span>
-        {% if r.time %}<span class="card-time">{{ r.time | escape }}</span>{% elsif mins > 0 %}<span class="card-time">{% if mins >= 60 %}{{ mins | divided_by: 60 }} h {% endif %}{% if rest > 0 %}{{ rest }} min{% endif %}</span>{% endif %}
+        {% if r.time %}<span class="card-time">{% include time.html minutes=r.time %}</span>{% endif %}
       </a>
       {% endfor %}
     </div>
   </section>
+  {% endif %}
   {% endfor %}
 </div>
 <p id="empty" hidden>No recipes match.</p>
+<div id="picker" hidden>
+  <span id="picked" aria-live="polite"></span>
+  <button type="button" id="pick-cancel" class="btn">Cancel</button>
+  <button type="button" id="pick-go" class="btn primary" disabled>Generate list</button>
+</div>
+<dialog id="list" aria-labelledby="list-title">
+  <header>
+    <h2 id="list-title">Shopping list</h2>
+    <button type="button" id="list-close" class="btn" aria-label="Close">Close</button>
+  </header>
+  <div id="list-body"></div>
+  <footer>
+    <span class="hint">Tick what you already have. The rest is copied.</span>
+    <button type="button" id="list-copy" class="btn primary">Copy list</button>
+  </footer>
+</dialog>

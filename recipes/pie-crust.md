@@ -1,8 +1,8 @@
 ---
 title: "Pie Crust"
-category: Sides & sauces
+category: Baking & desserts
 servings: 2 crusts
-time: "15 min + 1 hr chilling"
+time: 75
 ---
 
 Source: [Preppy Kitchen](https://preppykitchen.com/classic-pastry-crust/). Makes two 23 cm crusts. For more than two, make separate batches rather than doubling.

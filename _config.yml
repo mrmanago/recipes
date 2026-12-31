@@ -1,6 +1,20 @@
 title: Recipes
 description: Recipes I cook and get asked about.
 
+# Home page sections, in display order. Any other category is listed after these.
+sections:
+  - Main dishes
+  - Sides & sauces
+  - Breakfast
+  - Baking & desserts
+
+# Filter rows on the home page. Tags not listed here appear in an "Other" row.
+tag_groups:
+  - name: Main ingredient
+    tags: [beef, chicken, fish, pork, vegetarian]
+  - name: Equipment
+    tags: [oven, air fryer, tosti machine]
+
 defaults:
   - scope:
       path: "recipes"
@@ -9,4 +23,4 @@ defaults:
 
 exclude:
   - README.md
-  - test.js
+  - tests

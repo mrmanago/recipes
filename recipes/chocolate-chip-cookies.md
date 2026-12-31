@@ -1,9 +1,9 @@
 ---
 title: "Chocolate Chip Cookies"
-category: Desserts
+category: Baking & desserts
 tags: [oven]
 servings: 32 cookies
-time: "About 30 min"
+time: 30
 ---
 
 Source: [Preppy Kitchen](https://preppykitchen.com/chewy-chocolate-chip-cookies/)
@@ -15,7 +15,7 @@ Source: [Preppy Kitchen](https://preppykitchen.com/chewy-chocolate-chip-cookies/
 - {3/4} tsp salt
 - {227} g unsalted butter, softened
 - {165} g light brown sugar
-- {100} g white sugar
+- {100} g sugar
 - {1} egg
 - {1} tbsp vanilla
 - {270} g semisweet chocolate chips

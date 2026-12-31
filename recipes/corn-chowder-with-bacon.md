@@ -1,17 +1,17 @@
 ---
 title: "Corn Chowder with Bacon"
 category: Main dishes
-tags: [pork, stove top]
+tags: [pork]
 servings: 5
-time: "50 min"
+time: 50
 ---
 
 Source: [RecipeTin Eats](https://www.recipetineats.com/corn-chowder-with-bacon/)
 
 ## Ingredients
 
-- {4} ears corn or {750} g frozen or canned kernels
-- {1} tsp butter for the bacon
+- {4} ears corn (or {750} g frozen or canned kernels)
+- {1} tsp butter, for the bacon
 - {250} g bacon, chopped
 - {30} g butter
 - {1} garlic clove, minced
@@ -20,11 +20,12 @@ Source: [RecipeTin Eats](https://www.recipetineats.com/corn-chowder-with-bacon/)
 - {500} ml low-sodium chicken stock
 - {720} ml milk
 - {600} g potatoes, in 1 cm cubes
-- {2} thyme sprigs or {1} tsp dried
+- {2} sprigs thyme (or {1} tsp dried)
 - {1} bay leaf
-- {180} ml cream
+- {180} ml heavy cream
 - {50} g sliced spring onion greens
-- Salt and pepper
+- Salt
+- Black pepper
 
 ## Steps
 

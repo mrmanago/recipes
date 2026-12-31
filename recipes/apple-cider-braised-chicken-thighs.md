@@ -1,26 +1,27 @@
 ---
 title: "Apple Cider Braised Chicken Thighs"
 category: Main dishes
-tags: [chicken, stove top]
-time: "About 45-50 min"
+tags: [chicken]
+time: 50
 ---
 
 Based on poulet à la normande (Normandy chicken).
 
 ## Ingredients
 
-- {680} g boneless, skinless chicken thighs
+- {680} g chicken thighs, boneless and skinless
 - {2} large sweet onions, thinly sliced
 - {4} garlic cloves, minced
 - {240} ml apple cider
-- {120} ml chicken broth
+- {120} ml chicken stock
 - {2} tbsp Dijon mustard
 - {3} tbsp avocado oil, divided
 - {28} g butter
 - {2} tsp fresh thyme leaves, plus more to serve
-- {1} tbsp flour / cornstarch mixed with {2} tbsp water
-- Kosher salt and black pepper
-- Mashed potatoes or roasted sweet potatoes, to serve
+- {1} tbsp flour (or cornstarch), mixed with {2} tbsp water
+- Salt
+- Black pepper
+- Mashed potatoes (or roasted sweet potatoes), to serve
 
 ## Steps
 

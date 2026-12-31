@@ -3,9 +3,7 @@ title: "Sun-Dried Tomato, Spinach, and Ricotta Grilled Cheese"
 category: Main dishes
 tags: [vegetarian, tosti machine]
 servings: 4 sandwiches
-time: "18 min"
-prep: 10 min
-cook: 8 min
+time: 18
 ---
 
 ## Ingredients
@@ -14,10 +12,11 @@ cook: 8 min
 - {250} g ricotta cheese
 - {55} g shredded mozzarella cheese
 - {55} g sun-dried tomatoes, chopped (packed in oil, drained)
-- {30} g fresh spinach leaves
-- {10} g grated Parmesan cheese
+- {30} g fresh spinach
+- {10} g grated parmesan
 - {28} g unsalted butter, softened
-- Pinch of salt and black pepper
+- Salt, a pinch
+- Black pepper, a pinch
 
 ## Steps
 

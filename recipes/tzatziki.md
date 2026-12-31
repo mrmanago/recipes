@@ -1,9 +1,8 @@
 ---
 title: "Tzatziki"
 category: Sides & sauces
-tags: [sauce]
 servings: 4
-time: "About 25 min"
+time: 25
 ---
 
 Source: [RecipeTin Eats](https://www.recipetineats.com/tzatziki/)
@@ -15,9 +14,9 @@ Source: [RecipeTin Eats](https://www.recipetineats.com/tzatziki/)
 - {1} tbsp lemon juice
 - {1} tbsp extra virgin olive oil
 - {1} garlic clove, minced
-- {1/4} heaped tsp salt
-- Pinch of black pepper
-- {2} tbsp finely chopped dill or mint (optional)
+- {1/4} tsp salt, heaped
+- Black pepper, a pinch
+- {2} tbsp dill (or mint), finely chopped (optional)
 
 ## Steps
 

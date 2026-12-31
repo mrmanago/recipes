@@ -1,9 +1,9 @@
 ---
 title: "Chili con Carne"
 category: Main dishes
-tags: [beef, stove top]
+tags: [beef]
 servings: 5
-time: "40 min"
+time: 40
 ---
 
 Source: [RecipeTin Eats](https://www.recipetineats.com/chilli-con-carne/)
@@ -17,11 +17,20 @@ Source: [RecipeTin Eats](https://www.recipetineats.com/chilli-con-carne/)
 - {500} g ground beef
 - {3} tbsp tomato paste
 - {800} g crushed tomatoes
-- {420} g can kidney beans, drained
+- {420} g kidney beans, canned, drained
 - {2} beef stock cubes
 - {1 1/2} tsp sugar
 - {120} ml water (360 ml for slow cooking)
-- Spices: {1}-{2} tsp cayenne, {4} tsp paprika, {5} tsp cumin, {2} tsp garlic powder, {2} tsp onion powder, {2} tsp oregano, {1 1/2} tsp salt
+
+### Spices
+
+- {1}-{2} tsp cayenne
+- {4} tsp paprika
+- {5} tsp cumin
+- {2} tsp garlic powder
+- {2} tsp onion powder
+- {2} tsp dried oregano
+- {1 1/2} tsp salt
 
 ## Steps
 

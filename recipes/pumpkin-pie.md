@@ -1,9 +1,9 @@
 ---
 title: "Pumpkin Pie"
-category: Desserts
+category: Baking & desserts
 tags: [oven]
 servings: 1 pie
-time: "1½ hr + cooling"
+time: 90
 ---
 
 Source: [Preppy Kitchen](https://preppykitchen.com/pumpkin-pie-2/)

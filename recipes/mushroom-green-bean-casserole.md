@@ -1,19 +1,19 @@
 ---
 title: "Mushroom Green Bean Casserole"
 category: Sides & sauces
-tags: [stove top, oven]
-time: "About 1 hr"
+tags: [oven]
+time: 60
 ---
 
 ## Ingredients
 
 ### Topping
 
-- {4} slices sourdough
+- {4} slices sourdough bread
 - {50} g fried shallots
 - {1} tsp salt
 - {1/4} tsp black pepper
-- {25} g grated Parmigiano Reggiano
+- {25} g grated parmesan
 - {85} g unsalted butter, melted
 
 ### Filling
@@ -22,7 +22,7 @@ time: "About 1 hr"
 - {57} g butter
 - {450} g mushrooms, sliced
 - {1} tsp salt
-- {1/4} tsp pepper
+- {1/4} tsp black pepper
 - {2} tbsp garlic
 - {4} tbsp flour
 - {355} ml chicken stock

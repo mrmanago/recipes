@@ -3,7 +3,7 @@ title: "Lemon Garlic Salmon Tray Bake"
 category: Main dishes
 tags: [fish, oven]
 servings: 4
-time: "About 20 min"
+time: 20
 ---
 
 Source: [RecipeTin Eats](https://www.recipetineats.com/lemon-garlic-salmon-tray-bake-easy-healthy/)
@@ -17,11 +17,15 @@ Source: [RecipeTin Eats](https://www.recipetineats.com/lemon-garlic-salmon-tray-
 - {1} tsp Dijon mustard
 - {2} garlic cloves, grated
 - {1/2} tsp salt
-- {1/4} tsp pepper
+- {1/4} tsp black pepper
 - {3} bunches asparagus, trimmed
 - {200} g cherry tomatoes
-- {2} tsp olive oil, {1/4} tsp salt and pepper for the veg
-- Parmesan, lemon and parsley, to serve
+- {2} tsp olive oil, for the veg
+- {1/4} tsp salt, for the veg
+- {1/4} tsp black pepper, for the veg
+- Parmesan, to serve
+- Lemon, to serve
+- Parsley, to serve
 
 ## Steps
 

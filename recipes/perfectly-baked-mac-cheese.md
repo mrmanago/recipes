@@ -1,9 +1,9 @@
 ---
 title: "Perfectly Baked Mac & Cheese"
 category: Main dishes
-tags: [vegetarian, stove top, oven]
+tags: [vegetarian, oven]
 servings: 6
-time: "About 1 hr"
+time: 60
 ---
 
 Source: [Joshua Weissman](https://www.joshuaweissman.com/recipes/the-best-mac-and-cheese-2-ways)

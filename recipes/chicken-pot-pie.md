@@ -1,11 +1,9 @@
 ---
 title: "Chicken Pot Pie"
 category: Main dishes
-tags: [chicken, stove top, oven]
+tags: [chicken, oven]
 servings: 4
-time: "1¼ hr + 30 min cooling"
-prep: 15 min
-cook: 60 min
+time: 105
 ---
 
 Source: [RecipeTin Eats](https://www.recipetineats.com/chicken-pot-pie/), with a [pie crust](pie-crust.html) lid instead of puff pastry.
@@ -17,7 +15,7 @@ Source: [RecipeTin Eats](https://www.recipetineats.com/chicken-pot-pie/), with a
 - {600} g chicken breast (or boneless thighs)
 - {500} ml milk
 - {250} ml chicken stock
-- {2} tsp chicken or vegetable stock powder
+- {2} tsp stock powder, chicken or vegetable
 - {2} sprigs thyme (optional)
 
 ### Filling

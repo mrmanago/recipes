@@ -1,16 +1,16 @@
 ---
 title: "Gyudon"
 category: Main dishes
-tags: [beef, stove top]
+tags: [beef]
 servings: 2
-time: "20 min"
+time: 20
 ---
 
 Source: [Just One Cookbook](https://www.justonecookbook.com/gyudon/)
 
 ## Ingredients
 
-- {225} g thinly sliced beef (ribeye)
+- {225} g beef (ribeye), thinly sliced
 - {115} g yellow onion, thinly sliced
 - {1} green onion, sliced
 - {120} ml dashi
@@ -18,7 +18,8 @@ Source: [Just One Cookbook](https://www.justonecookbook.com/gyudon/)
 - {2} tbsp mirin
 - {3} tbsp soy sauce
 - {1} tbsp sugar
-- {500} g cooked Japanese rice and pickled red ginger, to serve
+- {500} g cooked Japanese rice, to serve
+- Pickled red ginger, to serve
 
 ## Steps
 

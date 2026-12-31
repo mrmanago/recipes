@@ -5,10 +5,8 @@ layout: default
   {% if page.image %}<img class="hero" src="{{ '/images/' | append: page.image | relative_url }}" alt="">{% endif %}
   <h1>{{ page.title | escape }}</h1>
   <p class="meta">
-    {% if page.time %}<span>{{ page.time | escape }}</span>{% endif %}
-    {% if page.prep %}<span>Prep {{ page.prep | escape }}</span>{% endif %}
-    {% if page.cook %}<span>Cook {{ page.cook | escape }}</span>{% endif %}
-    {% for tag in page.tags %}<a class="tag" href="{{ '/' | relative_url }}?tag={{ tag | url_encode }}">{{ tag | escape }}</a>{% endfor %}
+    {% if page.time %}<span>{% include time.html minutes=page.time %}</span>{% endif %}
+    {% for tag in page.tags %}{% assign g = 0 %}{% for group in site.tag_groups %}{% if group.tags contains tag %}{% assign g = forloop.index %}{% endif %}{% endfor %}<a class="tag g{{ g }}" href="{{ '/' | relative_url }}?tag={{ tag | url_encode }}">{{ tag | escape }}</a>{% endfor %}
   </p>
   <div class="tools">
     <div id="scale" hidden>

@@ -1,17 +1,18 @@
 ---
 title: "Beef Stroganoff"
 category: Main dishes
-tags: [beef, stove top]
+tags: [beef]
 servings: 4
-time: "30 min"
+time: 30
 ---
 
 Source: [RecipeTin Eats](https://www.recipetineats.com/beef-stroganoff/)
 
 ## Ingredients
 
-- {600} g boneless rib eye or sirloin
-- {1/2} tsp salt and {1/4} tsp pepper
+- {600} g rib eye (or sirloin), boneless
+- {1/2} tsp salt
+- {1/4} tsp black pepper
 - {2} tbsp vegetable oil
 - {1} large onion, sliced
 - {300} g mushrooms, sliced
@@ -20,7 +21,7 @@ Source: [RecipeTin Eats](https://www.recipetineats.com/beef-stroganoff/)
 - {500} ml low-salt beef stock
 - {1} tbsp Dijon mustard
 - {160} g sour cream
-- {250}-{300} g pasta or egg noodles
+- {250}-{300} g pasta (or egg noodles)
 - Chives (optional)
 
 ## Steps
